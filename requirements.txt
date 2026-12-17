@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+streamlit
+groq
+httpx
+beautifulsoup4
+chromadb
+sentence-transformers
+rank_bm25
+pydantic
+python-dotenv
+pytest
